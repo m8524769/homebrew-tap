@@ -19,6 +19,7 @@ cask "mermaid-code" do
   end
 
   auto_updates true
+  depends_on :macos
 
   app "Mermaid Code.app"
 
