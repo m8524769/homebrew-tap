@@ -4,9 +4,9 @@
 cask "mermaid-code" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.10.0"
-  sha256 arm:   "ae1887318051c1bf1ef05b68e2635bbac4d442a563cee88bd7db16d2d3a473b1",
-         intel: "9a7ba75829662f94e02bf6ecc4054f6689cd8746039dc0c3e79aaf6a203837c0"
+  version "0.11.0"
+  sha256 arm:   "456d8cd812d14d2b379fa19119a6f9c9c1100ccec90920a742c348a6e605d51c",
+         intel: "54b41580e1a3ad14a68dc78f3ae7457443a87f16a277d75312439617a934772a"
 
   url "https://github.com/m8524769/mermaid-code/releases/download/v#{version}/Mermaid.Code_#{version}_#{arch}.dmg"
   name "Mermaid Code"
